@@ -2,12 +2,8 @@ import streamlit as st
 import requests
 import os
 import time
-from dotenv import load_dotenv
 
-# Load API Key
-load_dotenv()
-API_KEY = os.getenv("GROQ_API_KEY")
-
+API_KEY = st.secrets["GROQ_API_KEY"]
 API_URL = "https://api.groq.com/openai/v1/chat/completions"
 
 st.set_page_config(page_title="GroqBot", page_icon="🤖")
